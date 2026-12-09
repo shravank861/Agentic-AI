@@ -1,0 +1,84 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Length 640 >>
+stream
+BT
+/F1 11 Tf
+50 750 Td
+(Sample RAG Document) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Overview) Tj
+0 -14 Td
+(This sample PDF is for practicing document loaders and chunking.) Tj
+0 -14 Td
+(RAG retrieves small passages and passes them to a language model.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Fixed-size chunking) Tj
+0 -14 Td
+(Splits text into roughly equal segments with optional overlap.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Recursive chunking) Tj
+0 -14 Td
+(Splits on paragraphs, lines, then spaces until chunks fit size limits.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Structure-based chunking) Tj
+0 -14 Td
+(Uses headings and sections; Markdown conversion often helps PDFs.) Tj
+ET
+endstream
+endobj
+3 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 612 792] /Contents 2 0 R /Resources << /Font << /F1 1 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 212 >>
+stream
+BT
+/F1 11 Tf
+50 750 Td
+(Appendix) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Sample Corp was incorporated in 2017 in Oregon \(fictional demo\).) Tj
+0 -14 Td
+(This page gives PyPDFLoader a second page for split exercises.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 6 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 1 0 R >> >> >>
+endobj
+6 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+7 0 obj
+<< /Type /Catalog /Pages 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 n 
+0000000085 00000 n 
+0000000776 00000 n 
+0000000902 00000 n 
+0000001165 00000 n 
+0000001291 00000 n 
+0000001354 00000 n 
+trailer
+<< /Size 8 /Root 7 0 R >>
+startxref
+1403
+%%EOF
