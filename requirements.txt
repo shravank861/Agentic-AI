@@ -1,0 +1,6 @@
+# What I needed on top of a normal Python 3.12 env.
+# The agents course venv already has these.
+langgraph>=0.4.8
+langchain>=0.3.25
+langchain-openai>=0.3.21
+python-dotenv>=1.0.1
